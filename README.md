@@ -1,24 +1,43 @@
-# Signature Portfolio
+# Thalapathy Vijay — From Cinema to Public Life
 
-create an portfolio project for me it should be best level with proper effects and colour pallete make sure it is best and effective listing all social handles
+A premium digital archive celebrating the cinematic legacy and public journey of Thalapathy Vijay.
 
-This project was built with [Lovable](https://lovable.dev).
+**Theme:** An era of cinema. A new chapter of public life.
 
-## Build with Lovable
+## Stack
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/e626182d-82bd-4c34-8884-846ab7dd73b9).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+- TanStack Start (React + TypeScript)
+- Vite 8
+- Tailwind CSS v4
+- Google Fonts (Oswald, Inter, Playfair Display)
 
 ## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+```bash
+npm install
 npm run dev
 ```
+
+## Production build
+
+```bash
+npm run build
+npm run preview
+```
+
+## Deploy to Vercel
+
+Connect the GitHub repository to Vercel. Framework preset: Vite.  
+Build command: `npm run build`  
+Output: handled by TanStack Start / Nitro.
+
+No environment variables required for the static archival experience.
+
+## Content notes
+
+Biographical and political milestones are drawn from publicly reported sources.  
+This site is an independent archival presentation and is not an official government or party publication.
+
+## License
+
+Independent presentation. All trademarks and images remain the property of their respective owners.
